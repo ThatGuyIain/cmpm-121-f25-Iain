@@ -22,6 +22,9 @@ const counterElement = document.getElementById("counter")!;
 
 button.addEventListener("click", () => {
   // This looks like to a good place to add some logic!
-  counter++;
+  counter += 1;
+  if (counterElement) {
+    counterElement.textContent = counter.toString();
+  }
   console.log("I have these thingies:", button, counterElement, counter);
 });
