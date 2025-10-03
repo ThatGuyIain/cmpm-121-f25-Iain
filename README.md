@@ -44,3 +44,10 @@ This project is configured for automatic deployment to GitHub Pages using GitHub
 2. Under "Source", select "GitHub Actions"
 3. The workflow will automatically deploy on pushes to the `main` branch
 4. Your site will be published at `https://<your-github-username>.github.io/<repository-name>/`
+
+### Added Changes
+
+1. Added an incrementor and updated the webpage
+2. Changed the page background color
+3. Changed the text font and color
+4. Changed the button
